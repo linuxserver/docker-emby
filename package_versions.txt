@@ -246,7 +246,7 @@ libcrypt1                                                                      1
 libcurl4t64                                                                    8.18.0-1ubuntu2.9                     deb          
 libdb5.3t64                                                                    5.3.28+dfsg2-10ubuntu1                deb          
 libdebconfclient0                                                              0.280ubuntu1                          deb          
-libexpat1                                                                      2.7.4-1ubuntu0.5                      deb          
+libexpat1                                                                      2.7.4-1ubuntu0.6                      deb          
 libext2fs2t64                                                                  1.47.2-3ubuntu4                       deb          
 libffi8                                                                        3.5.2-4                               deb          
 libgcc-s1                                                                      16-20260322-1ubuntu1.1                deb          
